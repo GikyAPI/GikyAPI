@@ -2,10 +2,10 @@
 
 [![Website](https://img.shields.io/badge/Website-gikyapi.com-2563eb?style=flat-square)](https://gikyapi.com/)
 [![MCP Endpoint](https://img.shields.io/badge/Hosted_MCP-gikyapi.com%2Fmcp-10b981?style=flat-square)](https://gikyapi.com/mcp-server/)
-[![Live Models](https://img.shields.io/badge/Live_Models-54_Models-7c3aed?style=flat-square)](https://gikyapi.com/models/)
+[![Live Models](https://img.shields.io/badge/Live_Models-103_Models-7c3aed?style=flat-square)](https://gikyapi.com/models/)
 [![License: MIT](https://img.shields.io/badge/SDKs_%26_Skills-MIT-f59e0b?style=flat-square)](https://github.com/GikyAPI/gikyapi-mcp)
 
-**[Giky API](https://gikyapi.com/)** gives developers and AI coding agents (**Claude Code, Codex, Cursor, Claude Desktop, VS Code, Gemini CLI**) one clean async REST API (`POST /v1/tasks`), a zero-dependency CLI & local Stdio MCP server (`giky`), and a hosted Streamable HTTP MCP endpoint (`https://gikyapi.com/mcp`) across **54 live multimodal models** (27 image & 3D, 22 video, 5 music & audio).
+**[Giky API](https://gikyapi.com/)** gives developers and AI coding agents (**Claude Code, Codex, Cursor, Claude Desktop, VS Code, Gemini CLI**) one clean async REST API (`POST /v1/tasks`), a zero-dependency CLI & local Stdio MCP server (`giky`), and a hosted Streamable HTTP MCP endpoint (`https://gikyapi.com/mcp`) across **103 live multimodal models** (38 video, 35 image, 8 music, 8 3D, 6 voice, plus vision, workflows & code).
 
 - **Pay-as-you-go prepaid credits**: `$1 = 100 credits`, starting from `$5` via Stripe, credits never expire, **20 free signup credits (`$0.20`)** with no card required.
 - **Zero-surprise engineering**: Strict OpenAPI 3.1 JSON schemas (`additionalProperties: false`), UUID `Idempotency-Key` retries, `--max-usd` budget fuses before spending, HMAC-SHA256 webhooks, and automatic balance restoration on failed tasks (`$0.00` charged on failures).
@@ -35,7 +35,7 @@ node giky-cli.mjs models
 node giky-cli.mjs schema seedance-2-5
 ```
 
-## Featured Live Video Models (22 live)
+## Featured Live Video Models (38 live)
 
 | Model Slug | Name | Capabilities | Starting Price | Docs |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ node giky-cli.mjs schema seedance-2-5
 | `kling-4-0` | Kling 4.0 | image-to-video, text-to-video | $0.179429/second | [Specs](https://gikyapi.com/models/kling-4-0/) |
 | `minimax-h3` | MiniMax H3 | text-to-video, image-to-video | $0.062/second | [Specs](https://gikyapi.com/models/minimax-h3/) |
 
-## Featured Live Image & 3D Models (27 live)
+## Featured Live Image & 3D Models (35 image · 8 3D live)
 
 | Model Slug | Name | Capabilities | Starting Price | Docs |
 | --- | --- | --- | --- | --- |
@@ -87,3 +87,10 @@ node giky-cli.mjs schema seedance-2-5
 - Developer Docs & OpenAPI 3.1: https://gikyapi.com/docs/ · https://gikyapi.com/openapi.json
 - Hosted MCP Server: https://gikyapi.com/mcp
 - Support: support@gikyapi.com
+
+## Official Channels
+
+- Website: https://gikyapi.com/
+- Live Benchmarks & Pricing: https://gikyapi.com/benchmarks/
+- X (Twitter): https://x.com/gikyapi_ai
+- YouTube: https://www.youtube.com/@gikyapi_ai
